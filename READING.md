@@ -4,6 +4,7 @@ A collection of links to content I have enjoyed reading, and you might too.
 
 ## 2026
 
+* `Imagine if you read about the construction of Notre-Dame de Paris. Generations of workers, precise and hard to learn techniques, the whole thing. Some design elements we still don't fully understand today how they work. Then someone in Texas made a giant 3D printer that shot out a one to one copy in six months. Also there's a gift shop.` -- [So all software is free as in money now?](https://matduggan.com/so-all-software-is-free-as-in-money-now/) <kbd>#ai</kbd>
 * [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/) <kbd>#ai</kbd>
 * [All AI-generated code should be Open Source](https://jakub.jankiewicz.org/blog/ai-code-open-source/) <kbd>#ai</kbd>
 * [AI Is a Tool. Using It Well Takes Skill.](https://yyhh.org/blog/2026/10/ai-is-a-tool/) <kbd>#ai</kbd>
