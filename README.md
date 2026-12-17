@@ -16,6 +16,7 @@ Some links that I have slowly been gathering and often refer to...
 - https://www.dns.toys/ - Useful utilities and services over DNS (weather, conversion etc)
 - https://flatgithub.com/ - View flatfile data from Github in a nice table
 - https://file.pizza/ - In browser P2P file sharing
+- https://transfer.pw/ - Share passwords or other sensitive text via an encrypted, one-time link
 
 ## Life
 
