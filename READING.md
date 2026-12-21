@@ -4,6 +4,7 @@ A collection of links to content I have enjoyed reading, and you might too.
 
 ## 2026
 
+* [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) <kbd>#ai</kbd> <kbd>#oh-dear</kbd>
 * [How I Got a Live Feed of Everyone’s Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) <kbd>#ai</kbd> <kbd>#oh-dear</kbd>
 * `Imagine if you read about the construction of Notre-Dame de Paris. Generations of workers, precise and hard to learn techniques, the whole thing. Some design elements we still don't fully understand today how they work. Then someone in Texas made a giant 3D printer that shot out a one to one copy in six months. Also there's a gift shop.` -- [So all software is free as in money now?](https://matduggan.com/so-all-software-is-free-as-in-money-now/) <kbd>#ai</kbd>
 * [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/) <kbd>#ai</kbd>
